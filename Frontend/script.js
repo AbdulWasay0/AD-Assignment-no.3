@@ -8,9 +8,8 @@ if (location.protocol === "file:") {
   location.replace(serverUrl + "/");
 }
 
-const API_URL = window.API_ORIGIN
-  ? window.API_ORIGIN + "/api"
-  : location.port === "5500" ? serverUrl + "/api" : "/api";
+// Vercel forwards /api to Render. Only local Live Server needs a separate origin.
+const API_URL = location.port === "5500" ? serverUrl + "/api" : "/api";
 
 // Keep the staff token in memory only. Reloading the page clears it.
 let accessToken = "";

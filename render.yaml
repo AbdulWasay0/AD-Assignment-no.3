@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: bahria-student-api
+    runtime: node
+    plan: free
+    rootDir: Backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: DB_NAME
+        value: UniversityDB
+      - key: MONGODB_URI
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: DASHBOARD_TOKEN
+        generateValue: true

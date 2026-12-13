@@ -1,0 +1,10 @@
+node_modules/
+.env*
+.vercel/
+Database/
+Screenshots/
+Documentation/
+dist/
+*.log
+*.pem
+*.key

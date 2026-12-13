@@ -1,0 +1,9 @@
+{
+  "name": "bahria-student-management",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix Backend start",
+    "dev": "npm --prefix Backend run dev",
+    "test": "npm --prefix Backend test"
+  }
+}

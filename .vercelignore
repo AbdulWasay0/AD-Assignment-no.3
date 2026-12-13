@@ -1,0 +1,7 @@
+Backend/
+Database/
+Documentation/
+Screenshots/
+.env*
+dist/
+node_modules/
